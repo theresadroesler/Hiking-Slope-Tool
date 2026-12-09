@@ -1,10 +1,9 @@
-# Hiking Slope Tool
+# Hiking-Slope-Tool
 
 A QGIS plugin that colors a hiking route by its gradient.
 
 Select a line layer, choose an elevation model, and every section of the route is colored
-according to its slope: blue for descents, green for flat parts, yellow to red for
-increasingly steep ascents. Elevations are downloaded automatically. When you edit the
+according to its slope. Elevations are downloaded automatically. When editing the
 route, the coloring updates by itself.
 
 ## Features
@@ -25,7 +24,7 @@ route, the coloring updates by itself.
   the route if you like.
 - **Interactive elevation profile** colored by slope, with zoom and pan, export as image
   and CSV, and the option to show huts along the way.
-- **Huts and inns** within 250 m of the route as an extra point layer.
+- **Hut and inn data** (data/dav_huts.geojson): "Hütten und Jugendherbergen", Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0. The original KML file was converted to GeoJSON.
 
 ## Requirements
 
@@ -106,7 +105,8 @@ stay grey and the plugin tells you the covered share.
   OpenGeoHub, CC BY 4.0
 - **Transformation grid MGI → ETRS89**: Bundesamt für Eich- und Vermessungswesen (BEV),
   CC BY 4.0
-- **Hut and inn data** (data/dav_huts.geojson): "Hütten und Jugendherbergen", Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0. The original KML file was converted to GeoJSON.
+- **Hut and inn data** (`data/dav_huts.geojson`): TODO – add source and licence before
+  publishing.
 
 ## License
 
