@@ -3,7 +3,7 @@
 A QGIS plugin that colors a hiking route by its gradient.
 
 Select a line layer, choose an elevation model, and every section of the route is colored
-according to its slope. Elevations are downloaded automatically. When editig the
+according to its slope. Elevations are downloaded automatically. When editing the
 route, the coloring updates by itself.
 
 ## Features
