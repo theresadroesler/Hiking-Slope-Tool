@@ -1,0 +1,41 @@
+# This file contains metadata 
+
+[general]
+name=Hiking Slope Tool
+qgisMinimumVersion=3.28
+description=Dynamically colors routes by gradient
+version=0.1
+author=Mira Friederich and Theresa Drösler
+email=mira.friederich@stud-mail.uni-wuerzburg.de
+
+about=Colors a hiking route by its gradient. Select a line layer (.shp or .gpkg), choose an elevation model, and each section of the route is colored according to its slope. Section length, gradient classes and colors can be adjusted. The coloring is a dynamic layer style and updates automatically when the route is edited.
+ Optional extras: distance markers along the route showing the remaining distance, ascent, descent and walking time (DIN 33466); an interactive elevation profile that can be exported as image or CSV; huts and inns within 250 m of the route.
+ Elevation models: EU_DTM 30 m (Europe), DTM Tyrol 5 m, DTM Bavaria 5 m, GEDTM30 30 m (worldwide), or your own raster file.
+ Requirements and restrictions: An internet connection is needed to download elevation data. EU_DTM requires a free OpenTopography account and API key (https://portal.opentopography.org/myopentopo); the other models need no key. The elevation profile requires matplotlib, which is included in the standard QGIS installers (on some Linux distributions it has to be installed separately). The Tyrol and Bavaria models only cover those regions, and the bundled hut data covers Bavaria only. Data sources and licenses are listed in the README.
+ Developed by students during a university course.
+
+tracker=https://github.com/theresadroesler/Hiking-Slope-Tool/issues
+repository=https://github.com/theresadroesler/Hiking-Slope-Tool
+# End of mandatory metadata
+
+# Recommended items:
+
+hasProcessingProvider=no
+# Uncomment the following line and add your changelog:
+# changelog=
+
+# Tags are comma separated with spaces allowed
+tags=vector,line,slope,elevation,DTM
+
+homepage=https://github.com/theresadroesler/Hiking-Slope-Tool
+# Category of the plugin: Raster, Vector, Database or Web
+category=Vector
+icon=icon.png
+# experimental flag
+experimental=True
+
+# deprecated flag (applies to the whole plugin, not just a single version)
+deprecated=False
+
+# If the plugin can run on QGIS Server.
+server=False
