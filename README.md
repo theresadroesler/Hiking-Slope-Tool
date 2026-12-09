@@ -1,5 +1,4 @@
 # Hiking-Slope-Tool
-# Hiking Slope Tool
 
 A QGIS plugin that colors a hiking route by its gradient.
 
