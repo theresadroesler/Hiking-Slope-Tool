@@ -42,7 +42,7 @@ route, the coloring updates by itself.
 Plugins…*, search for "Hiking Slope Tool". While the plugin is flagged experimental, enable
 *Show also experimental plugins* in the *Settings* tab.
 
-**From a ZIP file**: **From a ZIP file**: download `Hiking_Slope_Tool_vX.X.zip`from the [Releases](https://github.com/theresadroesler/Hiking-Slope-Tool/releases) page, then in QGIS go to *Plugins → Manage and Install Plugins… → Install from ZIP*., then in QGIS *Plugins → Manage and Install Plugins… → Install from ZIP*.
+**From a ZIP file**: **From a ZIP file**: download `Hiking_Slope_Tool_vX.X.zip`from the [Releases](https://github.com/theresadroesler/Hiking-Slope-Tool/releases) page, then in QGIS go to *Plugins → Manage and Install Plugins… → Install from ZIP*.
 
 The plugin appears in the *Vector* menu and as a toolbar button and opens as a dock panel.
 
