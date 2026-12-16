@@ -42,7 +42,7 @@ route, the coloring updates by itself.
 Plugins…*, search for "Hiking Slope Tool". While the plugin is flagged experimental, enable
 *Show also experimental plugins* in the *Settings* tab.
 
-**From a ZIP file**: **From a ZIP file**: download `Hiking_Slope_Tool_vX.X.zip`from the [Releases](https://github.com/theresadroesler/Hiking-Slope-Tool/releases) page, then in QGIS go to *Plugins → Manage and Install Plugins… → Install from ZIP*.
+**From a ZIP file**: download `Hiking_Slope_Tool_vX.X.zip` from the [Releases](https://github.com/theresadroesler/Hiking-Slope-Tool/releases) page, then in QGIS go to *Plugins → Manage and Install Plugins… → Install from ZIP*.
 
 The plugin appears in the *Vector* menu and as a toolbar button and opens as a dock panel.
 
@@ -61,6 +61,10 @@ The plugin appears in the *Vector* menu and as a toolbar button and opens as a d
 7. Click **Apply**. The elevation tiles for your route are downloaded (the route stays
    grey until they are ready) and the route is colored.
 8. Click **Remove** to restore the original style of the layer.
+
+## Example routes
+
+Two example routes for testing are in the [example_routes](example_routes) folder:
 
 ## Elevation models
 
