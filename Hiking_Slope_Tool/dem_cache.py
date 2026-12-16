@@ -312,7 +312,7 @@ class TirolSource(_Source):
     tile_size = 5000.0                        # 5 x 5 km = 1000 x 1000 pixels
     step_m = 5.0
     WCS = "https://gis.tirol.gv.at/arcgis/services/Service_Public/terrain/MapServer/WCSServer"
-    COVERAGE = "Gelaendemodell_5m_M28"
+    COVERAGE = "1"
     # Grid of the service (from DescribeCoverage) in EPSG:31254: the cell centers lie
     # on full 5 m, so the cell edges are at x2.5 / x7.5 (see ENVELOPE).
     # X0/Y0 = left/top EDGE of the grid. The request must fall exactly on these edges,
