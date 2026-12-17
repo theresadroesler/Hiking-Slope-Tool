@@ -6,7 +6,7 @@ qgisMinimumVersion=3.28
 description=Dynamically colors routes by gradient
 version=0.1
 author=Mira Friederich and Theresa Drösler
-email=mira.friederich@stud-mail.uni-wuerzburg.de
+email=mira.friederich@stud-mail.uni-wuerzburg.de, theresa.droesler@stud-mail.uni-wuerzburg.de
 
 about=Colors a hiking route by its gradient. Select a line layer (.shp or .gpkg), choose an elevation model, and each section of the route is colored according to its slope. Section length, gradient classes and colors can be adjusted. The coloring is a dynamic layer style and updates automatically when the route is edited.
  Optional extras: distance markers along the route showing the remaining distance, ascent, descent and walking time (DIN 33466); an interactive elevation profile that can be exported as image or CSV; huts and inns within 250 m of the route.
